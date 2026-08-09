@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>بجماليون - نحات</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            background: #bdbdbd;
+            color: #111;
+        }
+
+        body {
+            direction: rtl;
+            font-family: Arial, Tahoma, sans-serif;
+        }
+
+        .page {
+            width: 745px;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 45px 15px 70px;
+        }
+
+
+        /* =========================
+           شعار روبابيديا
+           ========================= */
+
+        .logo {
+            display: block;
+
+            width: 195px;
+            height: 95px;
+
+            object-fit: contain;
+
+            margin-right: 0;
+            margin-left: 0;
+            margin-bottom: 12px;
+        }
+
+
+        /* =========================
+           صندوق الاسم
+           ========================= */
+
+        .name-box {
+            width: 100%;
+
+            height: 87px;
+
+            border: 3px solid #111;
+
+            padding: 5px 28px;
+
+            text-align: right;
+
+            margin-bottom: 27px;
+        }
+
+        .name-box h1 {
+            margin: 0;
+
+            font-size: 39px;
+            font-weight: 400;
+
+            line-height: 1.15;
+        }
+
+        .name-box .job {
+            font-size: 23px;
+
+            margin-top: 0;
+
+            line-height: 1.1;
+        }
+
+
+        /* =========================
+           المقدمة
+           ========================= */
+
+        .intro {
+            margin: 0 5px 25px;
+
+            text-align: right;
+
+            font-size: 25px;
+
+            line-height: 1.65;
+
+            font-weight: 400;
+        }
+
+
+        /* =========================
+           صورة بجماليون
+           ========================= */
+
+        .image-section {
+            text-align: center;
+
+            margin-top: 4px;
+
+            margin-bottom: 25px;
+        }
+
+        .pygmalion-image {
+            display: block;
+
+            width: 270px;
+            height: 190px;
+
+            object-fit: cover;
+
+            margin: 0 auto 4px;
+        }
+
+        .caption {
+            margin: 0 auto;
+
+            width: 300px;
+
+            font-size: 16px;
+
+            line-height: 1.5;
+
+            text-align: center;
+        }
+
+
+        /* =========================
+           العناوين
+           ========================= */
+
+        .section-title {
+            margin: 22px 0 25px;
+
+            text-align: center;
+
+            font-size: 43px;
+
+            font-weight: 400;
+
+            line-height: 1.25;
+        }
+
+
+        /* =========================
+           النصوص
+           ========================= */
+
+        .text {
+            margin: 0 5px 25px;
+
+            text-align: right;
+
+            font-size: 25px;
+
+            line-height: 1.7;
+
+            font-weight: 400;
+        }
+
+
+        /* =========================
+           الموبايل
+           ========================= */
+
+        @media (max-width: 600px) {
+
+            .page {
+                width: 100%;
+
+                padding: 30px 15px 60px;
+            }
+
+            .logo {
+                width: 180px;
+                height: 85px;
+            }
+
+            .name-box {
+                height: auto;
+
+                min-height: 82px;
+
+                padding: 5px 20px;
+            }
+
+            .name-box h1 {
+                font-size: 32px;
+            }
+
+            .name-box .job {
+                font-size: 20px;
+            }
+
+            .intro,
+            .text {
+                font-size: 20px;
+
+                line-height: 1.7;
+            }
+
+            .pygmalion-image {
+                width: 260px;
+                height: 185px;
+            }
+
+            .caption {
+                font-size: 15px;
+            }
+
+            .section-title {
+                font-size: 35px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <main class="page">
+
+
+        <!-- ==================================================
+             صورة روبابيديا الشفافة
+             ================================================== -->
+
+        <img
+            class="logo"
+            src="https://i.ibb.co/d0ncHHs9/Picsart-26-08-08-23-47-46-377.png"
+            alt="روبابيديا"
+        >
+
+
+        <!-- ==================================================
+             اسم الشخصية
+             ================================================== -->
+
+        <section class="name-box">
+
+            <h1>
+                بجماليون
+            </h1>
+
+            <div class="job">
+                نحات
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             المقدمة
+             ================================================== -->
+
+        <p class="intro">
+            بجماليون أسطورة إغريقية لنحات وقع في حب تمثال صنعه فدبت فيه الروح.
+            ألهمت هذه القصة أعمالاً أدبية عالمية وعربية شهيرة، أبرزها مسرحية
+            جورج برنارد شو الاجتماعية، ومسرحية توفيق الحكيم الفلسفية التي تناقش
+            الصراع بين الفن والحياة، وتأثير نفسي يُعرف بتوقعات النجاح.
+        </p>
+
+
+        <!-- ==================================================
+             صورة بجماليون وهو ينحت التمثال
+             ================================================== -->
+
+        <div class="image-section">
+
+            <img
+                class="pygmalion-image"
+                src="https://i.ibb.co/0pVhz7rF/native.jpg"
+                alt="بجماليون يقوم بنحت تمثال علي هيئة امرأة."
+            >
+
+            <p class="caption">
+                بجماليون يقوم بنحت تمثال علي هيئة امرأة.
+            </p>
+
+        </div>
+
+
+        <!-- ==================================================
+             الأسطورة اليونانية القديمة
+             ================================================== -->
+
+        <h2 class="section-title">
+            الأسطورة اليونانية القديمة.
+        </h2>
+
+
+        <p class="text">
+            نحات اسمه بجماليون صنع تمثالاً لامرأة بالغة الجمال.
+            وقع النحات في حب تمثاله لشدة إتقانه.
+            طلب من الإلهة فينوس (أفروديت) أن تحيي التمثال.
+            استجابت الإلهة ودبت الروح في التمثال لتصير امرأة حية.
+        </p>
+
+
+        <!-- ==================================================
+             مسرحية توفيق الحكيم
+             ================================================== -->
+
+        <h2 class="section-title">
+            مسرحية الكاتب المصري توفيق الحكيم.
+        </h2>
+
+
+        <p class="text">
+            مسرحية ذهنية فلسفية تعكس الصراع بين جمال الفن وواقع الحياة.
+            يطلب الفنان من الآلهة إرجاع زوجته التي كانت تمثالاً إلى جماد لعدم
+            تحمله عيوب البشر، ثم يصيبه الندم.
+            تناقش حدود قدرة الإنسان وسعيه المستحيل نحو الكمال المطلق.
+        </p>
+
+
+    </main>
+
+</body>
+
+</html>
